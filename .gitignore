@@ -1,0 +1,43 @@
+adk-docs/
+adk-python/
+adk-samples
+
+# Byte-compiled / optimized / compiled files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+*.swp
+*.bak
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Test and coverage artifacts
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Logs and databases
+*.log
+*.sqlite3
+instance/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+.env
+.env.local
